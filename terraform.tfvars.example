@@ -1,0 +1,45 @@
+################################################################################
+# Required Variables
+################################################################################
+
+cluster_name = "my-eks-cluster"
+aws_region   = "us-east-1"
+
+################################################################################
+# Optional Variables - Uncomment and modify as needed
+################################################################################
+
+# Karpenter Configuration
+# karpenter_namespace = "kube-system"
+# karpenter_version   = "1.2.1"
+# karpenter_replicas  = 2
+
+# NodePool Configuration
+# node_pool_name = "default"
+
+# Instance Types
+# instance_families = ["c5", "m5", "r5", "c6i", "m6i", "r6i", "c7i", "m7i"]
+# instance_sizes    = ["medium", "large", "xlarge", "2xlarge"]
+# capacity_types    = ["on-demand", "spot"]
+# architecture      = ["amd64"]
+
+# Scaling Limits
+# node_pool_cpu_limit    = 1000
+# node_pool_memory_limit = "1000Gi"
+
+# Node Lifecycle
+# consolidation_policy = "WhenEmptyOrUnderutilized"
+# consolidation_after  = "30s"
+# expire_after         = "720h"
+
+# AMI and Storage
+# ami_selector_alias = "al2023@latest"
+# volume_size        = "100Gi"
+# volume_type        = "gp3"
+
+# Tags
+# tags = {
+#   Environment = "production"
+#   Team        = "platform"
+#   ManagedBy   = "terraform"
+# }
